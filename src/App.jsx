@@ -43,7 +43,7 @@ export default function App() {
         tech:["Java 21","spring Boot","websocket","STOMP","React 19","vite"],
         github: "https://github.com/Sanjeev-Chauhan7", 
       live: "https://chat-application-4pgr.vercel.app/",
-      image: "https://images.unsplash.com/photo-1611746872915-?w=600&=format&fit=crop&q=60" // Aesthetic chat layout photo
+      image: homeui // Aesthetic chat layout photo
     },
     {
         title:"Employee Management System",
@@ -200,7 +200,7 @@ export default function App() {
             <div className ="grid md:grid-cols-2 lg:grid-cols-3 gap-8"> {projectList.map((project,idx)=>
             <div key={idx}className="glass rounded-2xl overflow-hidden glass-hover flex flex-col group transition-all duration-300">
               <div className="aspect-video w-full overflow-hidden bg-slate-900 border border-white/5">
-              <img src="{project.image} " alt="{project.title} " className="w-full h-full object-cover group-hover:scale-105 transition- transform duration-500"/>
+              <img src={project.image} alt={project.title}  className="w-full h-full object-cover group-hover:scale-105 transition- transform duration-500"/>
               </div>  
                   
               <div className=" p-6 flex-1 flex flex-col">
